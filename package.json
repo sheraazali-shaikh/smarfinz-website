@@ -1,0 +1,11 @@
+import React from "react";
+
+export default function App() {
+  return (
+    <div style={{textAlign:"center",padding:"50px"}}>
+      <h1>SmarFinZ Pvt. Ltd.</h1>
+      <h2>Think Smart. Think SmarFinZ.</h2>
+      <p>GST | Income Tax | Company Compliance | Regulatory Services</p>
+    </div>
+  );
+}
